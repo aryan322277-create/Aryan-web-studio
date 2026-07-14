@@ -30,7 +30,25 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
-      <WhatsAppFloat />
+      <WhatsAppFloat /><a
+  href="https://wa.me/918881035676?text=Hi%20Aryan%20Web%20Studio,%20I%20want%20a%20website."
+  target="_blank"
+  rel="noopener noreferrer"
+  style={{
+    position: "fixed",
+    bottom: "20px",
+    right: "20px",
+    background: "#25D366",
+    color: "#fff",
+    padding: "15px 18px",
+    borderRadius: "50px",
+    textDecoration: "none",
+    fontWeight: "bold",
+    zIndex: 9999
+  }}
+>
+  💬 WhatsApp
+</a>
     </>
   )
 }
